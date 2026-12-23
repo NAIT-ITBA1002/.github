@@ -15,7 +15,14 @@ NAIT lists no prerequisite courses for ITBA1002. The course is not available thr
 ```mermaid
 flowchart TD
     program["IT Business Analysis program"] --> course["ITBA1002 · Strategy Analysis<br/>No prerequisite courses"]
+    course --> ITBA1502["ITBA1502"]
+    course --> ITBA2001["ITBA2001"]
 ```
+
+## Courses that require ITBA1002
+
+- [ITBA1502 · IT Project Fundamentals](https://github.com/NAIT-ITBA1502)
+- [ITBA2001 · Business Requirements Analysis](https://github.com/NAIT-ITBA2001)
 
 ## ITBA links
 
